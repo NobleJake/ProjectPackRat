@@ -432,7 +432,7 @@
     "use_action":
       {
         "type": "cast_spell",
-        "spell_id": "arcana_item_ritual_blade_restoration",
+        "spell_id": "sq_dummy_arcana_item_ritual_blade_restoration",
         "no_fail": true,
         "need_wielding": true,
         "level": 0
@@ -469,24 +469,36 @@
   },
   {
     "type": "SPELL",
-    "id": "arcana_item_ritual_blade_restoration",
+    "id": "sq_dummy_arcana_item_ritual_blade_restoration",
     "name": { "str": "Rehabilitation" },
     "description": "Restores a large amount of stamina and splits an enemy.",
     "sprite": "fd_fatigue",
     "valid_targets": [ "self", "hostile" ],
-    "extra_effects": [ { "id": "arcana_item_ritual_blade_cleaving", "hit_self": false } ],
+    "extra_effects": [
+      { "id": "sq_ritual_blade_stamina", "hit_self": true },
+      { "id": "sq_dummy_arcana_item_ritual_blade_cleaving", "hit_self": false }
+    ],
     "message": "A pulse of pure dimensional energy lances from your blade!",
-    "effect": "recover_energy",
-    "effect_str": "STAMINA",
+    "effect": "target_attack",
     "flags": [ "SILENT", "NO_HANDS", "NO_LEGS" ],
-    "min_damage": 6500,
-    "max_damage": 6500,
     "min_range": 3,
     "max_range": 3
   },
   {
     "type": "SPELL",
-    "id": "arcana_item_ritual_blade_cleaving",
+    "id": "sq_ritual_blade_stamina",
+    "name": { "str": "Rehabilitation" },
+    "description": "Restores a large amount of stamina.",
+    "valid_targets": [ "self" ],
+    "effect": "recover_energy",
+    "effect_str": "STAMINA",
+    "flags": [ "SILENT", "NO_HANDS", "NO_LEGS" ],
+    "min_damage": 6500,
+    "max_damage": 6500
+  },
+  {
+    "type": "SPELL",
+    "id": "sq_dummy_arcana_item_ritual_blade_cleaving",
     "name": { "str": "Divine Wrath" },
     "description": "Splits an enemy.",
     "sprite": "fd_fatigue",
