@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Jake's_Squirrel_mod\n"
-"POT-Creation-Date: 2026-11-28 13:59+0300\n"
+"POT-Creation-Date: 2026-12-04 13:58+0300\n"
 "PO-Revision-Date: \n"
 "Last-Translator: midgardormr <midgardormr@gmail.com>\n"
 "Language-Team: \n"
@@ -800,8 +800,6 @@ msgid "Corsair blitz strike suit's cyan visor."
 msgstr "Голубой визор для рейдового силового бронекостюма «Корсар»."
 
 #: items/advtech/sq_advanced_armor_colors.json
-#| msgid "Pioneer visor: cyan"
-#| msgid_plural "Pioneer visors: red"
 msgid "Pioneer visor: cyan"
 msgid_plural "Pioneer visors: cyan"
 msgstr[0] "визор «Пионера»: голубой"
@@ -2617,8 +2615,15 @@ msgstr "мощная атака с отбрасыванием, 166% дробящ
 
 #: items/advtech/sq_hardlight_fusion_and_gunmods.json
 #, c-format
-msgid "<npcname> strike %s down for the finishing blow."
-msgstr "<npcname> наносит добивающий удар по цели (%s)."
+#| msgid "You strike %s down for the finishing blow"
+msgid "You strike %s down for the finishing blow."
+msgstr "Вы наносите добивающий удар по цели (%s)."
+
+#: items/advtech/sq_hardlight_fusion_and_gunmods.json
+#, c-format
+#| msgid "<npcname> strike %s down for the finishing blow."
+msgid "<npcname> strikes %s down for the finishing blow."
+msgstr "<npcname> добивает цель (%s)."
 
 #. ~ TOOL 'sq_fusion_hammer': gun_data.modes.0.1
 #: items/advtech/sq_hardlight_fusion_and_gunmods.json
@@ -3845,42 +3850,36 @@ msgstr[1] "обеднённого урана"
 msgstr[2] "обеднённого урана"
 
 #: items/advtech/sq_nano_generic_comp.json miscs/sq_requirements.json
-#, fuzzy
 #| msgid "dented"
 msgctxt "material damage verb"
 msgid "dented"
 msgstr "помято"
 
 #: items/advtech/sq_nano_generic_comp.json miscs/sq_requirements.json
-#, fuzzy
 #| msgid "scratched"
 msgctxt "material damage verb"
 msgid "scratched"
 msgstr "поцарапано"
 
 #: items/advtech/sq_nano_generic_comp.json miscs/sq_requirements.json
-#, fuzzy
 #| msgid "marked"
 msgctxt "material damage adjective"
 msgid "marked"
 msgstr "побито"
 
 #: items/advtech/sq_nano_generic_comp.json miscs/sq_requirements.json
-#, fuzzy
 #| msgid "dented"
 msgctxt "material damage adjective"
 msgid "dented"
 msgstr "помято"
 
 #: items/advtech/sq_nano_generic_comp.json miscs/sq_requirements.json
-#, fuzzy
 #| msgid "smashed"
 msgctxt "material damage adjective"
 msgid "smashed"
 msgstr "разбито"
 
 #: items/advtech/sq_nano_generic_comp.json miscs/sq_requirements.json
-#, fuzzy
 #| msgid "shattered"
 msgctxt "material damage adjective"
 msgid "shattered"
@@ -8428,14 +8427,13 @@ msgstr ""
 "и всё вокруг забрызгано кровью."
 
 #: items/item_common/sq_unrand.json
-#, fuzzy
 #| msgid "Hi no Arashi"
 #| msgid_plural "Hi no Arashi"
 msgid "Hi no Arashi (off)"
 msgid_plural "Hi no Arashi (off)"
-msgstr[0] "катана «Огненная буря»"
-msgstr[1] "катаны «Огненная буря»"
-msgstr[2] "катан «Огненная буря»"
+msgstr[0] "катана «Огненная буря» (выкл.)"
+msgstr[1] "катаны «Огненная буря» (выкл.)"
+msgstr[2] "катан «Огненная буря» (выкл.)"
 
 #. ~ Use action fireweapon_off.success_message for {'str_sp': 'Hi no Arashi
 #. (off)'}.
@@ -8461,14 +8459,13 @@ msgstr ""
 "чтобы испепелить врага"
 
 #: items/item_common/sq_unrand.json
-#, fuzzy
 #| msgid "Hi no Arashi"
 #| msgid_plural "Hi no Arashi"
 msgid "Hi no Arashi (on)"
 msgid_plural "Hi no Arashi (on)"
-msgstr[0] "катана «Огненная буря»"
-msgstr[1] "катаны «Огненная буря»"
-msgstr[2] "катан «Огненная буря»"
+msgstr[0] "катана «Огненная буря» (вкл.)"
+msgstr[1] "катаны «Огненная буря» (вкл.)"
+msgstr[2] "катан «Огненная буря» (вкл.)"
 
 #. ~ Use action fireweapon_on.noise_message for {'str_sp': 'Hi no Arashi
 #. (on)'}.
@@ -8506,14 +8503,13 @@ msgstr ""
 "чтобы перекрыть газ."
 
 #: items/item_common/sq_unrand.json
-#, fuzzy
 #| msgid "Ryu Ichimonji"
 #| msgid_plural "Ryu Ichimonji"
 msgid "Ryu Ichimonji (off)"
 msgid_plural "Ryu Ichimonji (off)"
-msgstr[0] "меч «Рю-итимондзи»"
-msgstr[1] "меча «Рю-итимондзи»"
-msgstr[2] "мечей «Рю-итимондзи»"
+msgstr[0] "нодати «Рю Итимондзи» (выкл.)"
+msgstr[1] "нодати «Рю Итимондзи» (выкл.)"
+msgstr[2] "нодати «Рю Итимондзи» (выкл.)"
 
 #. ~ Use action transform.msg for {'str_sp': 'Ryu Ichimonji (off)'}.
 #: items/item_common/sq_unrand.json
@@ -8539,14 +8535,13 @@ msgstr ""
 "смертельный удар."
 
 #: items/item_common/sq_unrand.json
-#, fuzzy
 #| msgid "Ryu Ichimonji"
 #| msgid_plural "Ryu Ichimonji"
 msgid "Ryu Ichimonji (on)"
 msgid_plural "Ryu Ichimonji (on)"
-msgstr[0] "меч «Рю-итимондзи»"
-msgstr[1] "меча «Рю-итимондзи»"
-msgstr[2] "мечей «Рю-итимондзи»"
+msgstr[0] "нодати «Рю Итимондзи» (вкл.)"
+msgstr[1] "нодати «Рю Итимондзи» (вкл.)"
+msgstr[2] "нодати «Рю Итимондзи» (вкл.)"
 
 #. ~ Use action transform.msg for {'str_sp': 'Ryu Ichimonji (on)'}.
 #: items/item_common/sq_unrand.json
@@ -8611,14 +8606,13 @@ msgstr ""
 "синим."
 
 #: items/item_common/sq_unrand.json
-#, fuzzy
 #| msgid "zero sabers"
 #| msgid_plural "zero sabers"
 msgid "zero sabers (off)"
 msgid_plural "zero sabers (off)"
-msgstr[0] "нуль-сабля"
-msgstr[1] "нуль-сабли"
-msgstr[2] "нуль-сабель"
+msgstr[0] "нуль-сабля (выкл.)"
+msgstr[1] "нуль-сабли (выкл.)"
+msgstr[2] "нуль-сабель (выкл.)"
 
 #. ~ Use action transform.msg for {'str_sp': 'zero sabers (off)'}.
 #: items/item_common/sq_unrand.json
@@ -8635,14 +8629,13 @@ msgstr ""
 "размашистые и круговые рубящие удары."
 
 #: items/item_common/sq_unrand.json
-#, fuzzy
 #| msgid "zero sabers"
 #| msgid_plural "zero sabers"
 msgid "zero sabers (on)"
 msgid_plural "zero sabers (on)"
-msgstr[0] "нуль-сабля"
-msgstr[1] "нуль-сабли"
-msgstr[2] "нуль-сабель"
+msgstr[0] "нуль-сабля (вкл.)"
+msgstr[1] "нуль-сабли (вкл.)"
+msgstr[2] "нуль-сабель (вкл.)"
 
 #. ~ Use action transform.msg for {'str_sp': 'zero sabers (on)'}.
 #: items/item_common/sq_unrand.json
@@ -8738,6 +8731,12 @@ msgstr ""
 #: items/item_common/sq_unrand.json
 msgid "A pulse of pure dimensional energy lances from your blade!"
 msgstr "Из вашего клинка вырывается импульс чистой пространственной энергии!"
+
+#. ~ Description for {'str': 'Rehabilitation'}
+#: items/item_common/sq_unrand.json
+#| msgid "Restores a large amount of stamina and splits an enemy."
+msgid "Restores a large amount of stamina."
+msgstr "Восстанавливает большой запас выносливости."
 
 #: items/item_common/sq_unrand.json
 msgid "Divine Wrath"
@@ -8990,46 +8989,40 @@ msgid "graphene"
 msgstr "графен"
 
 #: miscs/sq_requirements.json
-#, fuzzy
 #| msgid "ripped"
 msgctxt "material damage verb"
 msgid "ripped"
 msgstr "порвано"
 
 #: miscs/sq_requirements.json
-#, fuzzy
 #| msgid "cut"
 msgctxt "material damage verb"
 msgid "cut"
 msgstr "порезано"
 
 #: miscs/sq_requirements.json
-#, fuzzy
 #| msgid "ripped"
 msgctxt "material damage adjective"
 msgid "ripped"
 msgstr "порвано"
 
 #: miscs/sq_requirements.json
-#, fuzzy
 #| msgid "torn"
 msgctxt "material damage adjective"
 msgid "torn"
-msgstr "разорванный"
+msgstr "разорвано"
 
 #: miscs/sq_requirements.json
-#, fuzzy
 #| msgid "shredded"
 msgctxt "material damage adjective"
 msgid "shredded"
-msgstr "изодранный"
+msgstr "изодрано"
 
 #: miscs/sq_requirements.json
-#, fuzzy
 #| msgid "tattered"
 msgctxt "material damage adjective"
 msgid "tattered"
-msgstr "изорванный"
+msgstr "изорвано"
 
 #: miscs/sq_tailoring.json
 msgid "tailor's kit"
@@ -11080,8 +11073,6 @@ msgstr ""
 "обострит ваш слух."
 
 #: mutations/item.json
-#| msgid "Elven hearing serum"
-#| msgid_plural "Elven hearing serums"
 msgid "Fey hearing serum"
 msgid_plural "Fey hearing serums"
 msgstr[0] "сыворотка слуха фейри"
@@ -13247,10 +13238,6 @@ msgstr[2] "сывороток питания подножным кормом"
 
 #. ~ Description for Grazer serum
 #: mutations/item.json
-#| msgid ""
-#| "A special mutagenic serum designed to give you a single mutation. This one "
-#| "will make your tail as strong and powerful as an anaconda's. if your body "
-#| "supports it."
 msgid ""
 "A special mutagenic serum designed to give you a single mutation. This one "
 "will allow you to get nutrition from grass, underbrush and shrubs, if your "
@@ -14276,8 +14263,6 @@ msgstr ""
 "вашего внимания."
 
 #: mutations/item.json
-#| msgid "Alpha strength serum"
-#| msgid_plural "Alpha strength serums"
 msgid "Alpha perception serum"
 msgid_plural "Alpha perception serums"
 msgstr[0] "сыворотка совершенного восприятия"
@@ -15511,10 +15496,6 @@ msgstr[2] "сывороток токсичной кожи"
 
 #. ~ Description for Toxic skin serum
 #: mutations/item.json
-#| msgid ""
-#| "A special mutagenic serum designed to give you a single mutation. This one "
-#| "will make you hear as good as elves of fantasy settings, if your body "
-#| "supports it."
 msgid ""
 "A special mutagenic serum designed to give you a single mutation. This one "
 "is intended to make your flesh poisonous to creatures that bite you, if your"
