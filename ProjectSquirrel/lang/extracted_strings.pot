@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Jake's_Squirrel_mod\n"
-"POT-Creation-Date: 2026-11-28 13:59+0300\n"
+"POT-Creation-Date: 2026-12-04 13:58+0300\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -2131,7 +2131,12 @@ msgstr ""
 
 #: ./items/advtech/sq_hardlight_fusion_and_gunmods.json
 #, c-format
-msgid "<npcname> strike %s down for the finishing blow."
+msgid "You strike %s down for the finishing blow."
+msgstr ""
+
+#: ./items/advtech/sq_hardlight_fusion_and_gunmods.json
+#, c-format
+msgid "<npcname> strikes %s down for the finishing blow."
 msgstr ""
 
 #. ~ TOOL 'sq_fusion_hammer': gun_data.modes.0.1
@@ -7096,6 +7101,11 @@ msgstr ""
 #. ~ Message for SPELL '{'str': 'Rehabilitation'}'
 #: ./items/item_common/sq_unrand.json
 msgid "A pulse of pure dimensional energy lances from your blade!"
+msgstr ""
+
+#. ~ Description for {'str': 'Rehabilitation'}
+#: ./items/item_common/sq_unrand.json
+msgid "Restores a large amount of stamina."
 msgstr ""
 
 #: ./items/item_common/sq_unrand.json
