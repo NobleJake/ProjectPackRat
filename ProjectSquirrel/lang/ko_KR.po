@@ -2327,12 +2327,12 @@ msgstr "강력한 넉백 공격"
 #: items/advtech/sq_hardlight_fusion_and_gunmods.json
 #, c-format
 msgid "You strike %s down for the finishing blow."
-msgstr "%s을(를) 내려찍어 마무리 일격을 가합니다."
+msgstr "%s을(를) 내려찍어 마무리 일격을 가합니다"
 
 #: items/advtech/sq_hardlight_fusion_and_gunmods.json
 #, c-format
 msgid "<npcname> strikes %s down for the finishing blow."
-msgstr "<npcname>이(가) %s을(를) 내려찍어 마무리 일격을 가합니다."
+msgstr "<npcname>이(가) %s을(를) 내려찍습니다."
 
 #. ~ TOOL 'sq_fusion_hammer': gun_data.modes.0.1
 #: items/advtech/sq_hardlight_fusion_and_gunmods.json
@@ -3390,7 +3390,7 @@ msgstr ""
 #: items/advtech/sq_nano_generic_comp.json
 msgid "bundle of layered carbides"
 msgid_plural "bundles of layered carbides"
-msgstr[0] "겹층 탄화물 프레임"
+msgstr[0] "겹층 탄화물 묶음"
 
 #. ~ Description for {'str': 'bundle of layered carbides', 'str_pl': 'bundles
 #. of layered carbides'}
@@ -5314,7 +5314,8 @@ msgstr[0] "구리 조각 묶음"
 msgid ""
 "Scrap copper, bundled tightly together for storage.  Disassemble to unpack."
 msgstr ""
-"저장을 위해 꽉 묶어둔 구리 조각입니다. 분해하여 내용물을 꺼낼 수 있습니다."
+"저장을 위해 꽉 묶어둔 구리 조각입니다. 사용하거나 분해하여 내용물을 꺼낼 수 "
+"있습니다."
 
 #: items/item_common/sq_generic.json
 msgid "bundle of scrap brass"
@@ -6480,8 +6481,8 @@ msgid ""
 "fireproof fabric.  Durable and carefully crafted to hold as much stuff as "
 "possible."
 msgstr ""
-"케블라로 튼튼하게 보강되고, 노멕스 방화 직물로 만들어진 맞춤형 하이킹 배낭. "
-"최대한 많은 물건을 집어넣을 수 있도록 튼튼하고 세심하게 만들어졌습니다."
+"케블라로 튼튼하게 보강되고, 노멕스 방화 직물로 만들어진 맞춤형 배낭. 최대한 "
+"많은 물건을 집어넣을 수 있도록 튼튼하고 세심하게 만들어졌습니다."
 
 #: items/item_common/sq_nomex_survivor.json
 msgid "pair of survivor fireproof knee pads"
@@ -7191,7 +7192,7 @@ msgstr ""
 #: items/item_common/sq_unrand.json
 msgid "Hi no Arashi (off)"
 msgid_plural "Hi no Arashi (off)"
-msgstr[0] "히노아라시 (꺼짐)"
+msgstr[0] "히노아라시"
 
 #. ~ Use action fireweapon_off.success_message for {'str_sp': 'Hi no Arashi
 #. (off)'}.
@@ -7219,7 +7220,7 @@ msgstr ""
 #: items/item_common/sq_unrand.json
 msgid "Hi no Arashi (on)"
 msgid_plural "Hi no Arashi (on)"
-msgstr[0] "히노아라시 (켜짐)"
+msgstr[0] "히노아라시"
 
 #. ~ Use action fireweapon_on.noise_message for {'str_sp': 'Hi no Arashi
 #. (on)'}.
@@ -7259,7 +7260,7 @@ msgstr ""
 #: items/item_common/sq_unrand.json
 msgid "Ryu Ichimonji (off)"
 msgid_plural "Ryu Ichimonji (off)"
-msgstr[0] "류이치몬지 (꺼짐)"
+msgstr[0] "류이치몬지"
 
 #. ~ Use action transform.msg for {'str_sp': 'Ryu Ichimonji (off)'}.
 #: items/item_common/sq_unrand.json
@@ -7286,7 +7287,7 @@ msgstr ""
 #: items/item_common/sq_unrand.json
 msgid "Ryu Ichimonji (on)"
 msgid_plural "Ryu Ichimonji (on)"
-msgstr[0] "류이치몬지 (켜짐)"
+msgstr[0] "류이치몬지"
 
 #. ~ Use action transform.msg for {'str_sp': 'Ryu Ichimonji (on)'}.
 #: items/item_common/sq_unrand.json
@@ -7347,7 +7348,7 @@ msgstr ""
 #: items/item_common/sq_unrand.json
 msgid "zero sabers (off)"
 msgid_plural "zero sabers (off)"
-msgstr[0] "제로 세이버 (꺼짐)"
+msgstr[0] "제로 세이버"
 
 #. ~ Use action transform.msg for {'str_sp': 'zero sabers (off)'}.
 #: items/item_common/sq_unrand.json
@@ -7364,7 +7365,7 @@ msgstr "삼각형 모양의 검신을 가진 입자 검. 광역 공격과 회전
 #: items/item_common/sq_unrand.json
 msgid "zero sabers (on)"
 msgid_plural "zero sabers (on)"
-msgstr[0] "제로 세이버 (켜짐)"
+msgstr[0] "제로 세이버"
 
 #. ~ Use action transform.msg for {'str_sp': 'zero sabers (on)'}.
 #: items/item_common/sq_unrand.json
@@ -9605,8 +9606,8 @@ msgid ""
 "will make you capable of falling asleep just about anywhere, if your body "
 "supports it."
 msgstr ""
-"하나의 특정한 변이만을 제공하도록 설계된 특수 돌연변이 혈청. 당신을 깨무는 녀"
-"석들에게 고약한 맛을 선물합니다. 특정 임계 변이를 요구합니다."
+"하나의 특정한 변이만을 제공하도록 설계된 특수 돌연변이 혈청. 거의 어디에서나 "
+"잠들 수 있게 됩니다. 특정 임계 변이를 요구합니다."
 
 #: mutations/item.json
 msgid "Pain resistance serum"
