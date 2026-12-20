@@ -450,14 +450,14 @@
     "id": "tarkov_armor_6b2",
     "type": "ARMOR",
     "name": { "str": "6B2 body armor" },
-    "description": "An antique Soviet flak jacket. Made of nylon, cotton, and thin titanium plates. Offers minimal protection against shrapnel and pistol rounds, but it's cheap and reliable.",
-    "weight": "4500 g",
-    "volume": "4500 ml",
+    "description": "A Soviet-era body armor vest adopted in 1981.  Its construction combines layers of aramid fabric with overlapping thin titanium plates enclosed in a nylon cover.  Originally designed to protect against fragments and low-powered pistol rounds, it offers little protection against rifle fire.",
+    "weight": "5400 g",
+    "volume": "7500 ml",
     "price": "75 USD",
     "price_postapoc": "75 USD",
     "to_hit": -2,
     "bashing": 4,
-    "material": [ "cotton", "steel", "kevlar" ],
+    "material": [ "kevlar" ],
     "symbol": "[",
     "looks_like": "kevlar",
     "color": "green",
@@ -467,7 +467,7 @@
     "warmth": 25,
     "material_thickness": 4,
     "flags": [ "STURDY", "OUTER" ]
-  },
+}
   {
     "id": "tarkov_armor_drd",
     "type": "ARMOR",
