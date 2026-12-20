@@ -22,10 +22,11 @@
     "armor_bullet": 40,
     "armor_fire": 100,
     "vision_day": 50,
+	"vision_night": 12,
     "path_settings": { "max_dist": 40 },
     "revert_to_itype": "bot_sq_drone_companion",
     "death_function": [ "BROKEN" ],
-    "flags": [ "SEES", "HEARS", "ELECTRONIC", "FLIES", "COLDPROOF", "HARDTOSHOOT", "NO_BREATHE", "GUILT", "PATH_AVOID_DANGER_2", "PACIFIST", "PET_HARNESSABLE", "PET_MOUNTABLE", "CLIMBS", "CANPLAY" ]
+    "flags": [ "CAN_BE_ORDERED", "SEES", "HEARS", "ELECTRONIC", "FLIES", "COLDPROOF", "HARDTOSHOOT", "NO_BREATHE", "GUILT", "PATH_AVOID_DANGER_2", "PACIFIST", "PET_HARNESSABLE", "PET_MOUNTABLE", "CLIMBS", "CANPLAY" ]
   },
   {
     "id": "bot_sq_drone_companion",
@@ -139,7 +140,7 @@
 	],
     "revert_to_itype": "bot_sq_drone_pilot",
     "death_function": [ "BROKEN" ],
-    "flags": [ "SEES", "HEARS", "ELECTRONIC", "ELECTRIC", "COLDPROOF", "FIREPROOF", "NO_BREATHE", "GUILT", "PATH_AVOID_DANGER_2", "PET_HARNESSABLE", "CLIMBS", "CANPLAY", "HIT_AND_RUN", "PRIORITIZE_TARGETS" ]
+    "flags": [ "CAN_BE_ORDERED", "SEES", "HEARS", "ELECTRONIC", "ELECTRIC", "COLDPROOF", "FIREPROOF", "NO_BREATHE", "GUILT", "PATH_AVOID_DANGER_2", "PET_HARNESSABLE", "CLIMBS", "CANPLAY", "HIT_AND_RUN", "PRIORITIZE_TARGETS" ]
   },
   {
     "id": "bot_sq_drone_pilot",
@@ -257,7 +258,7 @@
 	],
     "revert_to_itype": "bot_sq_drone_power",
     "death_function": [ "BROKEN" ],
-    "flags": [ "SEES", "HEARS", "ELECTRONIC", "ELECTRIC", "COLDPROOF", "FIREPROOF", "NO_BREATHE", "GUILT", "PATH_AVOID_DANGER_2", "PET_HARNESSABLE", "CLIMBS", "CANPLAY", "PRIORITIZE_TARGETS" ]
+    "flags": [ "CAN_BE_ORDERED", "SEES", "HEARS", "ELECTRONIC", "ELECTRIC", "COLDPROOF", "FIREPROOF", "NO_BREATHE", "GUILT", "PATH_AVOID_DANGER_2", "PET_HARNESSABLE", "CLIMBS", "CANPLAY", "PRIORITIZE_TARGETS" ]
   },
   {
     "id": "bot_sq_drone_power",
